@@ -26,4 +26,4 @@ Open `nfc-smartid.html` in a browser. To try real NFC reading, serve it over HTT
 - Standards-compliant QR generation and NFC tag writing
 - Split the ~5,800-line file into modules
 
-Built by [Shreeya S](https://github.com/shreeyasriram10). License: not yet specified.
+Built by [Shreeya S](https://github.com/shreeyasriram10). License: [MIT](LICENSE).
